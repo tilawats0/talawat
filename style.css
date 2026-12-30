@@ -298,6 +298,8 @@ footer li a{display:grid;place-items:center;min-height:44px;padding-inline:12px;
 
 @media (min-width:720px){
  .nav nav{display:flex}
+ /* صورة الليل والنهار صغيرة على اللابتوب والآيباد والجوال بالعرض (طلب صاحب الموقع)، وبالطول كما هي */
+ .look .cmp{width:min(100%,620px,max(70vh,420px));margin-inline:0 auto}
  .phone{--w:330px}
  .verse{width:100%;max-width:1000px;aspect-ratio:1800/599}
  .m0{--m:url(img/tj-d-0.webp)}.m1{--m:url(img/tj-d-1.webp)}.m2{--m:url(img/tj-d-2.webp)}.m3{--m:url(img/tj-d-3.webp)}.m4{--m:url(img/tj-d-4.webp)}.m5{--m:url(img/tj-d-5.webp)}.m6{--m:url(img/tj-d-6.webp)}.m7{--m:url(img/tj-d-7.webp)}
